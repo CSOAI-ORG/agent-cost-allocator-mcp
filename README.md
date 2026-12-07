@@ -1,4 +1,3 @@
-[![MCP Scorecard: 90/100](https://img.shields.io/badge/proofof.ai-90%2F100-5b21b6)](https://proofof.ai/scorecard/agent-cost-allocator-mcp.html)
 
 mcp-name: io.github.CSOAI-ORG/agent-cost-allocator-mcp
 
@@ -77,8 +76,6 @@ MIT © [CSOAI-ORG](https://github.com/CSOAI-ORG)
   <sub>Built with 💜 by <a href="https://meok.ai">MEOK AI Labs</a> · UK Companies House 16939677</sub>
 </p>
 MIT. By [MEOK AI Labs](https://meok.ai) (CSOAI LTD, UK Companies House 16939677).
-
-
 
 ## Configuration
 
